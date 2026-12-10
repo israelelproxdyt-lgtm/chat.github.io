@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B3313 Speedrun Timer</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="timer-wrapper">
+    <div id="timer">00:00.00</div>
+    <div id="status" class="status"></div>
+
+    <div class="controls">
+      <button type="button" id="btn-start">Iniciar</button>
+      <button type="button" id="btn-pause">Pausar</button>
+      <button type="button" id="btn-complete">Completar</button>
+      <button type="button" id="btn-reset">Reiniciar</button>
+    </div>
+  </div>
+
+  <!-- Cambia la ruta o extension si tu archivo se llama distinto (ej. ./complete.wav) -->
+  <audio id="finish-sound" src="./complete.mp3" preload="auto"></audio>
+
+  <script src="./timer.js"></script>
+</body>
+</html>
